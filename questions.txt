@@ -1,0 +1,20 @@
+What is the capital of France?,Berlin,Madrid,Paris,Rome,3
+What is the capital of Japan?,Seoul,Tokyo,Beijing,Bangkok,2
+What is the capital of Australia?,Sydney,Melbourne,Canberra,Perth,3
+What is the capital of Canada?,Toronto,Ottawa,Vancouver,Montreal,2
+What is the capital of Italy?,Venice,Milan,Rome,Florence,3
+What is the capital of the United Kingdom?,London,Dublin,Manchester,Edinburgh,1
+What is the capital of Germany?,Munich,Berlin,Hamburg,Frankfurt,2
+What is the capital of India?,Mumbai,New Delhi,Bangalore,Kolkata,2
+What is the capital of China?,Shanghai,Beijing,Hong Kong,Guangzhou,2
+What is the capital of Brazil?,Rio de Janeiro,Sao Paulo,Brasilia,Salvador,3
+Which country has a maple leaf on its flag?,USA,Canada,UK,Australia,2
+Which country has a red circle on its flag?,China,Japan,South Korea,Thailand,2
+Which country has stars and stripes on its flag?,USA,Malaysia,Liberia,UK,1
+Which continent is Egypt in?,Asia,Europe,Africa,South America,3
+Which continent is Brazil in?,Africa,South America,Europe,Asia,2
+Which continent is Germany in?,Europe,Asia,Africa,Australia,1
+Where is the Eiffel Tower located?,Italy,France,Spain,Germany,2
+Where is the Great Wall located?,Japan,China,India,Mongolia,2
+What is the capital of Spain?,Barcelona,Madrid,Valencia,Seville,2
+What is the capital of South Korea?,Busan,Seoul,Incheon,Daegu,2
